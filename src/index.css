@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  @keyframes progress {
+    0% { width: 0%; }
+    100% { width: 100%; }
+  }
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
+  --animate-progress: progress 4.5s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+  --animate-float: float 4s ease-in-out infinite;
+  --animate-in: fadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
